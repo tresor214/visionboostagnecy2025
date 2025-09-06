@@ -1,0 +1,220 @@
+header img[src^="/IMAGE/accuel"] {
+    animation: accueilFadeZoom 2.5s ease-in-out infinite alternate;
+    box-shadow: 0 4px 24px rgba(0,120,215,0.10);
+}
+
+@keyframes accueilFadeZoom {
+    0% {
+        opacity: 0.7;
+        transform: scale(1) rotate(-2deg);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.05) rotate(2deg);
+    }
+    100% {
+        opacity: 0.7;
+        transform: scale(1) rotate(-2deg);
+    }
+}
+footer div a svg {
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    box-shadow: 0 2px 8px rgba(24,119,243,0.08);
+    border-radius: 50%;
+    background: #fff;
+    padding: 4px;
+    margin-right: 4px;
+    vertical-align: middle;
+    animation: bounceIcon 2.5s infinite cubic-bezier(.68,-0.55,.27,1.55);
+    opacity: 1;
+}
+@keyframes bounceIcon {
+    0%, 100% { transform: translateY(0) scale(1); }
+    10% { transform: translateY(-8px) scale(1.08); }
+    20% { transform: translateY(-12px) scale(1.12); }
+    30% { transform: translateY(-8px) scale(1.08); }
+    40% { transform: translateY(0) scale(1); }
+    50% { transform: translateY(0) scale(1); }
+    60% { transform: translateY(-6px) scale(1.06); }
+    70% { transform: translateY(-10px) scale(1.10); }
+    80% { transform: translateY(-6px) scale(1.06); }
+    90% { transform: translateY(0) scale(1); }
+}
+footer div a svg.facebook {
+    box-shadow: 0 0 0 4px #e3f0fc;
+    background: #e3f0fc;
+}
+footer div a svg.tiktok {
+    box-shadow: 0 0 0 4px #fce3fc;
+    background: #fce3fc;
+}
+footer div a svg.whatsapp {
+    box-shadow: 0 0 0 4px #e3fce3;
+    background: #e3fce3;
+}
+body {
+    background: linear-gradient(135deg, #e3f0fc 0%, #0078d7 100%);
+    font-family: 'Roboto', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+header {
+    background: #0078d7;
+    color: #fff;
+    padding: 32px 0 24px 0;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+nav ul li {
+    margin: 0 15px;
+}
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: background 0.2s;
+}
+nav ul li a:hover {
+    background: rgba(255,255,255,0.12);
+}
+header img[src="logo.png"] {
+    display: block;
+    margin: 0 auto 8px auto;
+    height: 80px;
+}
+header h1 {
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin: 0 0 8px 0;
+    letter-spacing: 2px;
+}
+main {
+    padding: 40px 20px;
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+section {
+    margin-bottom: 40px;
+}
+footer {
+    background: linear-gradient(90deg, #0078d7 0%, #e3f0fc 100%);
+    color: #fff;
+    padding: 24px 0 12px 0;
+    text-align: center;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    margin-top: 48px;
+    width: 100%;
+    box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+    position: static;
+}
+footer div a svg {
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 2px 8px rgba(24,119,243,0.08);
+    border-radius: 50%;
+    background: #fff;
+    padding: 4px;
+    margin-right: 4px;
+    vertical-align: middle;
+    animation: fadeInIcon 0.8s cubic-bezier(.68,-0.55,.27,1.55) forwards;
+    opacity: 0;
+}
+footer div a svg:hover {
+    transform: scale(1.15) rotate(-8deg);
+    box-shadow: 0 4px 16px rgba(24,119,243,0.18);
+    background: #e3f0fc;
+}
+@keyframes fadeInIcon {
+    to {
+        opacity: 1;
+    }
+}
+footer div a span {
+    transition: color 0.2s;
+}
+footer div a:hover span:last-child {
+    color: #0078d7;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    background: #f9f9fb;
+    padding: 32px 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,120,215,0.08);
+    max-width: 500px;
+    margin: 0 auto;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeInForm 1s ease-out 0.2s forwards;
+    transition: background 0.3s;
+}
+
+@keyframes fadeInForm {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+input, textarea {
+    padding: 12px;
+    border: 1.5px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 1em;
+    background: #fff;
+    transition: border-color 0.2s, box-shadow 0.3s;
+}
+input:hover, textarea:hover {
+    box-shadow: 0 2px 8px rgba(0,120,215,0.10);
+    border-color: #005fa3;
+}
+input:focus, textarea:focus {
+    border-color: #0078d7;
+    outline: none;
+    box-shadow: 0 0 0 2px #e3f0fc;
+}
+label {
+    font-weight: 500;
+    color: #222;
+    margin-bottom: 4px;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+button {
+    background: linear-gradient(90deg, #0078d7 60%, #005fa3 100%);
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 8px rgba(0,120,215,0.08);
+    transition: background 0.2s, transform 0.1s, box-shadow 0.3s;
+}
+button:hover {
+    background: linear-gradient(90deg, #005fa3 60%, #0078d7 100%);
+    transform: translateY(-2px) scale(1.03);
+    box-shadow: 0 4px 16px rgba(0,120,215,0.18);
+}
